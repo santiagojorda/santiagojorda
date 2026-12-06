@@ -11,7 +11,7 @@ Por otro lado, voy compilando y organizando material de las materias que curso e
 ## 🚀 Proyectos
 - [🎹 Maschine MK3 as Ableton Push](https://github.com/santiagojorda/maschine-mk3-as-ableton-push) — Converti tu Maschine MK3 en un controlador como Ableton Push con pantallas en vivo, mixer dinamico y control total para Live 12.
 - [📦 Baul](https://github.com/santiagojorda/Baul) — App de Android que monitorea carpetas de la galeria y sube automáticamente fotos/videos a Google Photos o Drive segun reglas configurables, liberando espacio local de forma segura.
-- [🎚️ Maicol Setlist](https://github.com/santiagojorda/maicol-setlist) — Sincronizador para shows en vivo: device de Max for Live + web local que le muestra a toda la banda, en su celu y con su propio machete, qué suena, en qué compás va y qué viene. Con ayudas habladas y metrónomo que siguen los compases y tempos del set.
+- [🎚️ Maicol Setlist](https://github.com/santiagojorda/maicol-setlist) — Herramienta para lanzar pistas en vivo de forma segura, con guía para los integrantes de la banda en sus celus: device de Max for Live + web local que muestra qué suena, en qué compás va y qué viene. Con ayudas habladas y metrónomo que siguen los compases y tempos del set.
 
 ---
 
