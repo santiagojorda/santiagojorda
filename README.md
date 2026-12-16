@@ -3,10 +3,10 @@
 [![YouTube](https://img.shields.io/badge/YouTube-Maicol%20Session-FF0000?style=for-the-badge&logo=youtube&logoColor=white)](https://www.youtube.com/watch?v=ImqHw-zkiZQ&list=PLxk2dEOPjuEYO00P264yMStEUhukVkO1y)
 [![Instagram](https://img.shields.io/badge/Instagram-@santiagojorda-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](http://instagram.com/santiagojorda)
 
-Estudiante de **Ingeniería en Informática en FIUBA** (UBA) 🇦🇷 · **Productor musical**
+**Ingeniero Informático** (UBA) 🇦🇷 · **Productor musical**
 
 Si caiste por aca de casualidad y no me conoces, te cuento: soy musico, productor y baterista profesional, me la paso armando plugins y scripts para producción musical. 
-Por otro lado, voy compilando y organizando material de las materias que curso en la FIUBA y lo subo todo aca.
+Por otro lado, voy compile y organice material de las materias que curse en FIUBA y lo subo todo aca.
 
 ## 🚀 Proyectos
 - [🎹 Maschine MK3 as Ableton Push](https://github.com/santiagojorda/maschine-mk3-as-ableton-push) — Converti tu Maschine MK3 en un controlador como Ableton Push con pantallas en vivo, mixer dinamico y control total para Live 12.
@@ -15,7 +15,7 @@ Por otro lado, voy compilando y organizando material de las materias que curso e
 
 ---
 
-## 📚 Material de FIUBA (Ingeniería en Informática)
+## 📚 Material de FIUBA (Ingeniería Informática)
 
 - [⭐ Probabilidad y Estadística](https://github.com/santiagojorda/FIUBA-probabilidad-y-estadistica) Todas las cátedras.
 - [⭐ Sistemas Distribuidos](https://github.com/santiagojorda/FIUBA-sistemas-distribuidos) Cátedra Roca.
